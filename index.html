@@ -18,23 +18,168 @@
         <!-- Make the container for the buttons -->
         <div class="calculator-buttons">
           <!-- Make the button for the numbers of the calculator -->
-          <button class="button" id="button0">0</button>
-          <button class="button" id="button1">1</button>
-          <button class="button" id="button2">2</button>
-          <button class="button" id="button3">3</button>
-          <button class="button" id="button4">4</button>
-          <button class="button" id="button5">5</button>
-          <button class="button" id="button6">6</button>
-          <button class="button" id="button7">7</button>
-          <button class="button" id="button8">8</button>
-          <button class="button" id="button9">9</button>
+          <button
+            class="button"
+            id="button0"
+            onclick="
+              calculate += 0;
+              console.log(calculate);
+            "
+          >
+            0
+          </button>
+          <button
+            class="button"
+            id="button1"
+            onclick="
+              calculate += 1;
+              console.log(calculate);
+            "
+          >
+            1
+          </button>
+          <button
+            class="button"
+            id="button2"
+            onclick="
+              calculate += 2;
+              console.log(calculate);
+            "
+          >
+            2
+          </button>
+          <button
+            class="button"
+            id="button3"
+            onclick="
+              calculate += 3;
+              console.log(calculate);
+            "
+          >
+            3
+          </button>
+          <button
+            class="button"
+            id="button4"
+            onclick="
+              calculate += 4;
+              console.log(calculate);
+            "
+          >
+            4
+          </button>
+          <button
+            class="button"
+            id="button5"
+            onclick="
+              calculate += 5;
+              console.log(calculate);
+            "
+          >
+            5
+          </button>
+          <button
+            class="button"
+            id="button6"
+            onclick="
+              calculate += 6;
+              console.log(calculate);
+            "
+          >
+            6
+          </button>
+          <button
+            class="button"
+            id="button7"
+            onclick="
+              calculate += 7;
+              console.log(calculate);
+            "
+          >
+            7
+          </button>
+          <button
+            class="button"
+            id="button8"
+            onclick="
+              calculate += 8;
+              console.log(calculate);
+            "
+          >
+            8
+          </button>
+          <button
+            class="button"
+            id="button9"
+            ondblclick="
+              calculate += 9;
+              console.log(calculate);
+            "
+          >
+            9
+          </button>
           <!-- Make the button for the operations of the calculator -->
-          <button class="button" id="add">+</button>
-          <button class="button" id="subtract">-</button>
-          <button class="button" id="multiply">x</button>
-          <button class="button" id="divide">/</button>
-          <button class="button" id="clear">C</button>
-          <button class="button" id="equals">=</button>
+          <button
+            class="button"
+            id="add"
+            onclick="
+              calculate += ' + ';
+              console.log(calculate);
+            "
+          >
+            +
+          </button>
+          <button
+            class="button"
+            id="subtract"
+            onclick="
+              calculate += ' - ';
+              console.log(calculate);
+            "
+          >
+            -
+          </button>
+          <button
+            class="button"
+            id="multiply"
+            onclick="
+              calculate += ' * ';
+              console.log(calculate);
+            "
+          >
+            x
+          </button>
+          <button
+            class="button"
+            id="divide"
+            onclick="
+              calculate += ' / ';
+              console.log(calculate);
+            "
+          >
+            /
+          </button>
+          <button
+            class="button"
+            id="clear"
+            onclick="
+            calculate = 0;
+            console.log('reset');
+            console.log(calculate;)
+          "
+          >
+            C
+          </button>
+          <button
+            class="button"
+            id="equals"
+            onclick="
+              calculate = eval(calculate);
+              console.log(calculate);
+            "
+          >
+            =
+          </button>
         </div>
       </div>
     </div>
